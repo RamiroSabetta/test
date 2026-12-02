@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contacto</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Contacto</h1>
+    <p class="sub">Escribinos y te respondemos a la brevedad.</p>
+
+    <form id="form" novalidate>
+      <label>
+        Nombre
+        <input type="text" name="nombre" required maxlength="100" autocomplete="name" />
+      </label>
+
+      <label>
+        Email
+        <input type="email" name="email" required maxlength="150" autocomplete="email" />
+      </label>
+
+      <label>
+        Mensaje
+        <textarea name="mensaje" rows="5" required maxlength="3000"></textarea>
+      </label>
+
+      <!-- Honeypot anti-spam: los humanos no lo ven -->
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+      <button type="submit" id="btn">Enviar</button>
+      <p id="status" role="status" aria-live="polite"></p>
+    </form>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
